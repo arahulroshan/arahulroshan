@@ -118,7 +118,7 @@
 <h3>🌦️ Atmosphere</h3>
 <p>Live weather dashboard with weather forecasts and location-based information.</p>
 <b>Tech:</b> HTML, CSS, JavaScript, Open-Meteo API
-
+<a href="https://github.com/arahulroshan/Weather-Dashboard">View Project →</a>
 </td>
 </tr>
 <tr>
@@ -174,7 +174,7 @@
 <h3>📋 Interactive To-Do List</h3>
 <p>Dynamic task management application using browser local storage.</p>
 <b>Tech:</b> HTML, CSS, JavaScript, LocalStorage
-
+<a href="https://github.com/arahulroshan/Interactive-To-Do-List">View Project →</a>
 </td>
 </tr>
 </table>
