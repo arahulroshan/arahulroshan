@@ -66,7 +66,7 @@
 
   <br/><br/>
 
-  <h3>💜 AI &amp; DS</h3>
+  <h3> AI &amp; DS</h3>
 
   <p>Building Intelligent Solutions</p>
 
