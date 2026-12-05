@@ -189,7 +189,7 @@
 
 <p align="center">
   Remote Internship | 2026<br/>
-  Completed four weekly project tasks.
+   Project-based Data Science Intern.
 </p>
 
 <p align="center">
@@ -213,7 +213,7 @@
 
 ---
 
-<h2 align="center">📊 GITHUB STATISTICS</h2>
+
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=arahulroshan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=8B5CF6&text_color=DDD6FE"/>
@@ -222,11 +222,9 @@
 
 ---
 
-<h2 align="center">🔥 GITHUB STREAK</h2>
 
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=arahulroshan&theme=dark&hide_border=true&background=0D1117&stroke=8B5CF6&ring=A855F7&fire=C4B5FD&currStreakLabel=A855F7&sideLabels=DDD6FE&currStreakNum=FFFFFF&sideNums=C4B5FD&dates=9CA3AF"/>
-</p>
+
+
 
 ---
 
@@ -300,17 +298,8 @@ Run workflow manually once.
   <a href="mailto:YOUR_EMAIL">
     <img src="https://img.shields.io/badge/Email-Contact-A855F7?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://x.com/YOUR_X_USERNAME">
-    <img src="https://img.shields.io/badge/X-Follow-8B5CF6?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
   <a href="https://instagram.com/YOUR_INSTAGRAM">
     <img src="https://img.shields.io/badge/Instagram-Follow-7C3AED?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://www.tiktok.com/@YOUR_TIKTOK">
-    <img src="https://img.shields.io/badge/TikTok-Follow-A855F7?style=for-the-badge&logo=tiktok&logoColor=white"/>
-  </a>
-  <a href="https://youtube.com/@YOUR_YOUTUBE">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-8B5CF6?style=for-the-badge&logo=youtube&logoColor=white"/>
   </a>
 </p>
 
