@@ -1,5 +1,11 @@
 <!-- ================================================== -->
-<!-- 
+<!--<p align="center">
+  <img src="./profile.png" width="160" height="160"
+       style="border-radius:50%; border:4px solid #A855F7;"
+       alt="Rahul Roshan"/>
+</p>
+
+<h1 align="center">Hey there, I'm A. Rahul Roshan 👋</h1>
 <!-- ================================================== -->
 
 <p align="center">
