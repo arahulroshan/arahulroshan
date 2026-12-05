@@ -73,7 +73,7 @@
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=python,js&theme=dark"/>
 </p>
 
 <h3 align="center">Web Development</h3>
