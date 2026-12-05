@@ -57,7 +57,21 @@
 </td>
 
 <td width="35%" align="center" valign="middle">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:4C1D95,50:7C3AED,100:A855F7&amp;height=200&amp;section=header&amp;text=AI%20%26%20DS&amp;fontSize=32&amp;fontColor=FFFFFF" width="100%"/>
+
+  <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-6D28D9?style=for-the-badge&amp;logo=brain&amp;logoColor=white" />
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/DATA_SCIENCE-8B5CF6?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
+
+  <br/><br/>
+
+  <h3>💜 AI &amp; DS</h3>
+
+  <p>Building Intelligent Solutions</p>
+
+  <p>Learning • Creating • Innovating</p>
+
 </td>
 </tr>
 </table>
