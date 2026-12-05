@@ -4,7 +4,7 @@
 <!-- ================================================== -->
 
 <p align="center">
-  <img src="./profile.png" width="160" alt="A. Rahul Roshan" style="border-radius:50%; border:4px solid #A855F7;"/>
+  <img src="./profile.png.jpeg" width="160" alt="A. Rahul Roshan"/> style="border-radius:50%; border:4px solid #A855F7;"/>
 </p>
 
 <h1 align="center">Hey there, I'm A. Rahul Roshan 👋</h1>
